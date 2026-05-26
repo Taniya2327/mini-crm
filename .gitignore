@@ -1,0 +1,6 @@
+crm.db
+crm
+crm.exe
+*.o
+*.out
+*.exe
